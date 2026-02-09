@@ -3,6 +3,9 @@ from app.infrastructure.persistence.in_memory_category_repository import (
     DEFAULT_CATEGORIES,
     InMemoryCategoryRepository,
 )
+from app.infrastructure.persistence.in_memory_statement_session_repository import (
+    InMemoryStatementSessionRepository,
+)
 from app.infrastructure.persistence.in_memory_transaction_repository import (
     InMemoryTransactionRepository,
 )
@@ -10,5 +13,6 @@ from app.infrastructure.persistence.in_memory_transaction_repository import (
 __all__ = [
     "InMemoryTransactionRepository",
     "InMemoryCategoryRepository",
+    "InMemoryStatementSessionRepository",
     "DEFAULT_CATEGORIES",
 ]
