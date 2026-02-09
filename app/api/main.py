@@ -1,14 +1,17 @@
 """
 FastAPI application entry point.
-Full routes will be added in Etapa 7.
 """
 from fastapi import FastAPI
+
+from app.api.routes import api
 
 app = FastAPI(
     title="BankStatement Analyzer",
     description="Upload bank statements, classify expenses, and generate financial insights.",
     version="0.1.0",
 )
+
+app.include_router(api)
 
 
 @app.get("/")
